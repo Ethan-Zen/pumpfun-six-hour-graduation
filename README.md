@@ -73,7 +73,7 @@ stops are what it costs to wait for them.
 
 ## Layout
 
-- `main.ts` — the entry point the grader runs; three lines.
+- `main.ts` — the entry point the grader runs; it only wires the strategy to the shim.
 - `strategy.ts` — the strategy, and its parameters.
 - `vendor/agentfun-bot.ts` — the kit's own `agent-fun/replay/v2` shim, vendored unchanged.
 
